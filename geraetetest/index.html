@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'">
+<title>Wissen Gerätetest</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon-192.png">
+<style>
+  body { font-family: system-ui, sans-serif; font-size: 18px; line-height: 1.4; margin: 0; padding: 12px; background: #fff; color: #111; }
+  h1 { font-size: 24px; margin: 0 0 12px; }
+  h2 { font-size: 20px; margin: 20px 0 6px; }
+  pre { font-size: 17px; white-space: pre-wrap; word-break: break-all; background: #f1f1f1; padding: 10px; border-radius: 6px; margin: 0; }
+  button { font-size: 20px; padding: 14px 20px; margin: 16px 0; border: 0; border-radius: 8px; background: #0a58ca; color: #fff; width: 100%; }
+  #meldung { font-size: 18px; min-height: 1.4em; }
+</style>
+</head>
+<body>
+<h1>Wissen Gerätetest</h1>
+<button id="kopieren" type="button">Alles kopieren</button>
+<div id="meldung"></div>
+
+<h2>Vollständige Adresse</h2>
+<pre id="adresse"></pre>
+
+<h2>Werte aus der Abfrage (nach ?)</h2>
+<pre id="abfrage"></pre>
+
+<h2>Werte hinter #</h2>
+<pre id="hash"></pre>
+
+<h2>Speicher</h2>
+<pre id="speicher"></pre>
+
+<h2>Als App gestartet?</h2>
+<pre id="standalone"></pre>
+
+<h2>User-Agent</h2>
+<pre id="ua"></pre>
+
+<script src="./geraetetest.js"></script>
+</body>
+</html>
